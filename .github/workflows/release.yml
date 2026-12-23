@@ -1,0 +1,73 @@
+name: Paquetes Windows
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: monitor/go.mod
+          cache-dependency-path: monitor/go.sum
+      - name: Compilar y verificar paquete portátil
+        shell: pwsh
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          if ($env:GITHUB_REF_TYPE -eq 'tag') { $version = $env:GITHUB_REF_NAME -replace '^v', '' }
+          if ($version -notmatch '^\d+\.\d+\.\d+$') { throw 'Usa una versión estable vMAJOR.MINOR.PATCH.' }
+          ./packaging/build-windows.ps1 -Version $version
+          "PACKAGE_VERSION=$version" >> $env:GITHUB_ENV
+      - name: Compilar instalador de usuario
+        shell: pwsh
+        run: |
+          $setup = Join-Path $env:RUNNER_TEMP 'innosetup-6.7.4.exe'
+          $dir = Join-Path $env:RUNNER_TEMP 'inno-portable'
+          Invoke-WebRequest 'https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe' -OutFile $setup
+          if ((Get-FileHash $setup -Algorithm SHA256).Hash -ne 'A549929319F9120716677C685535CA4671E4B937B5FDC87E2585F32D8EB30E8C') { throw 'SHA256 de Inno Setup inesperado.' }
+          $signature = Get-AuthenticodeSignature $setup
+          if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'Pyrsys B\.V\.') { throw 'Firma de Inno Setup inválida.' }
+          $proc = Start-Process -FilePath $setup -WindowStyle Hidden -ArgumentList @('/PORTABLE=1','/CURRENTUSER','/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES','/NOICONS',('/DIR="'+$dir+'"')) -PassThru -Wait
+          if ($proc.ExitCode) { throw 'Falló la preparación del compilador portátil.' }
+          $compiler = Join-Path $dir 'ISCC.exe'
+          & $compiler "/DAppVersion=$env:PACKAGE_VERSION" packaging/windows.iss
+          if ($LASTEXITCODE -ne 0) { throw 'Falló el compilador de Inno Setup.' }
+      - name: Calcular SHA256
+        shell: pwsh
+        run: |
+          Get-FileHash artifacts/pqrs-monitor-windows-amd64.zip, artifacts/pqrs-monitor-setup.exe -Algorithm SHA256 |
+            ForEach-Object { "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)" } |
+            Set-Content artifacts/SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pqrs-monitor-windows
+          path: |
+            artifacts/pqrs-monitor-windows-amd64.zip
+            artifacts/pqrs-monitor-setup.exe
+            artifacts/SHA256SUMS.txt
+          if-no-files-found: error
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pqrs-monitor-windows
+          path: artifacts
+      - name: Crear release del tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" artifacts/pqrs-monitor-windows-amd64.zip artifacts/pqrs-monitor-setup.exe artifacts/SHA256SUMS.txt --verify-tag --title "PQRS Monitor $RELEASE_TAG" --generate-notes

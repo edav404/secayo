@@ -1,6 +1,9 @@
 # Base legal (Colombia)
 
-> Notas de trabajo, no asesoría jurídica. Punto de partida para `src/data/legal-co.ts`.
+> La consulta posterior, con artículos y pendientes por fuente, está en [`src/data/sources.md`](../src/data/sources.md) y
+> prevalece sobre estas notas iniciales.
+
+> Notas de trabajo, no asesoría jurídica. Punto de partida del proyecto.
 
 Norma principal: **Resolución CRC 5050 de 2016** y sus modificaciones, Título II, Capítulo 1 (Régimen de Protección de
 los Derechos de los Usuarios de Servicios de Comunicaciones).

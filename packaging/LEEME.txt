@@ -1,0 +1,9 @@
+PQRS Monitor para Windows x64
+
+Extrae el ZIP completo antes de ejecutar pqrs-monitor.exe.
+Conserva la carpeta dist al lado del ejecutable.
+El monitor abre una consola y el tablero local http://localhost:8787.
+Cierra la consola con Ctrl+C para detenerlo.
+Los datos se guardan por usuario en LOCALAPPDATA, fuera del programa.
+El paquete portátil no requiere instalar Node.js ni Go.
+El instalador ofrece inicio de sesión automático como opción desmarcada.

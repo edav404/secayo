@@ -1,0 +1,13 @@
+services:
+  monitor:
+    image: secayo-monitor:latest
+    build: .
+    network_mode: host
+    environment:
+      PQRS_DATA_DIR: /data
+    volumes:
+      - pqrs-data:/data
+    restart: unless-stopped
+
+volumes:
+  pqrs-data:

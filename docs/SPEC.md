@@ -1,5 +1,8 @@
 # Especificación del MVP v1
 
+> Documento de alcance original. El monitor local, previsto para v2, entró en v1 por decisión posterior. El reclamo admite
+> varias caídas. La estructura real del código está en el [README](../README.md).
+
 ## Problema
 
 Los servicios de internet hogar fallan y reclamar es tedioso: hay que saber qué pedir, con qué fundamento, por dónde

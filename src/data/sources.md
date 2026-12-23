@@ -1,0 +1,27 @@
+# Fuentes y alcance
+
+Consulta: 22 de diciembre de 2026. Datos orientativos para PQR inicial por internet hogar. La aplicación no envía la reclamación ni decide derechos, responsabilidad, indemnización o montos.
+
+## Normativa
+
+- [CRC 5050 de 2016, compilación oficial](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_5050_2016.htm): arts. 2.1.11.1 y Anexo 2.1 para compensación condicionada; 2.1.24.2 para presentación, constancia y CUN con excepciones; 2.1.24.3 para respuesta a 15 días hábiles, pruebas motivadas y 15 adicionales, silencio positivo y efectos dentro de 72 horas; 2.1.24.5 para recursos en asuntos habilitados. No se incorporan fórmulas, umbrales ni promesas de descuentos. Ante fuerza mayor/caso fortuito revisar además 2.1.12.3.
+- [CRC 7811 de 2025](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_7811_2025.htm): cambios en presentación y respuesta. [CRC 8171 de 2026](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_8171_2026.htm): modificación de recursos. VERIFY_BEFORE_DEPLOY: la compilación marca suspensiones temporales en presentación/recursos; confirmar ámbito y vigencia antes de publicar. Se conservan únicamente reglas comunes sobre plazo, tipo de decisión y presentación simultánea de reposición y subsidiaria apelación ante el operador.
+- [Ley 51 de 1983, Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=4954): festivos fijos, trasladables y relativos a Pascua. Los sábados y domingos se excluyen del recordatorio, contado desde el día siguiente; es estimación inicial y no certificación del vencimiento.
+- [Ley 2578 de 2026, Rama Judicial](https://sidn.ramajudicial.gov.co/SIDN/DOCTRINA/TEXTOS_COMPLETOS/infografias/Leyes/2026/Ley_2578_2026.html): festivo de 9 de julio desde 2026. [Criterio oficial de traslado, Circular PCSJC26-26](https://actosadministrativos.ramajudicial.gov.co/Home/DetalleActoAdministrativo/19789). VERIFY_BEFORE_DEPLOY: comprobar futuras modificaciones, festivos extraordinarios y aplicabilidad del calendario al trámite. El motor traslada este festivo al lunes desde 2026.
+
+## Operadores
+
+Los enlaces también están en operators.ts. No se verificó radicación real ni autenticación.
+
+- [Tigo, ayuda oficial](https://www.tigo.com.co/preguntas-frecuentes-servicios-tigo): informa PQR por WhatsApp. VERIFY_BEFORE_DEPLOY: su [portal PQR](https://www.tigo.com.co/pqr/tigo/mantenimiento) estaba en mantenimiento en la consulta; usar la ayuda oficial para confirmar canal.
+- [Claro, PQR](https://www.claro.com.co/personas/legal-y-regulatorio/pqr/): selector de radicación. [Ayuda oficial](https://www.claro.com.co/personas/faqs/?procid=689a41cc2acb226858bbdf1b&q=pqr&stepId=689a4c6c2acb224eb5846cce): PQR de servicio fijo, datos, adjuntos, comprobante y CUN/radicado.
+- [Movistar, procedimiento oficial](https://atencion.movistar.com.co/legales/informacion-de-interes/como-radicar-una-pqr-o-una-solicitud-sobre-tu-informacion-personal.html): medios, datos y constancia. VERIFY_BEFORE_DEPLOY: puede mantener referencias antiguas en canales; el motor enlaza la guía y evita números y formularios inferidos.
+- [ETB, consulta PQR](https://etb.com/mietb/ConsultaPQR.aspx): enlace oficial a [formulario de radicación](https://etb.com/mietb/FormularioPQR.aspx), seguido y abierto en consulta.
+- [Somos, procedimiento oficial](https://www.somosinternet.com/legal/procedimiento-tramite-pqr): Servicios y Contacto > PQRs; respuesta por correo.
+- Otro: VERIFY_BEFORE_DEPLOY. Canal desconocido; sin enlace inferido.
+
+## Exportaciones
+
+PDF: jsPDF, Helvetica para español; paginado por líneas y numeración. Se usa exactamente el texto editado. Caracteres de otras escrituras y emojis requieren una fuente Unicode adicional no incluida.
+
+ICS: RFC 5545 con CRLF, plegado UTF-8 a 75 octetos y evento a las 09:00 America/Bogota. Solo contiene el recordatorio y fecha de radicación, sin datos personales. No se considera automáticamente la ampliación por pruebas: la descripción indica revisarla.

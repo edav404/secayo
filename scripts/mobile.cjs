@@ -39,7 +39,7 @@ async function run() {
     await click('Monitor')
     await shot('install')
     await click('Volver a la PQRS')
-    await page.getByText('Claro', { exact: true }).click()
+    await page.locator('.operator', { has: page.getByRole('radio', { name: 'Claro' }) }).click()
     await click('Continuar')
     await page.getByLabel('Inicio 1').fill('2026-01-16T13:00')
     await page.getByLabel('Sigue caído').uncheck()

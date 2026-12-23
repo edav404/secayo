@@ -20,6 +20,15 @@ Los enlaces también están en operators.ts. No se verificó radicación real ni
 - [Somos, procedimiento oficial](https://www.somosinternet.com/legal/procedimiento-tramite-pqr): Servicios y Contacto > PQRs; respuesta por correo.
 - Otro: VERIFY_BEFORE_DEPLOY. Canal desconocido; sin enlace inferido.
 
+- Movistar y Tigo: [comunicado oficial](https://www.movistar.com.co/movistar-ahora-es-tigo), consultado el 23 de diciembre de 2026. Coltel usa la marca Tigo desde octubre de 2026 y Colombia Telecomunicaciones S.A. ESP BIC sigue siendo la empresa prestadora. VERIFY_BEFORE_DEPLOY: confirmar destinatario y canal de PQR para clientes de Movistar.
+
+## Logos
+
+Archivos en `public/operators/`, sin modificar, descargados el 23 de diciembre de 2026. Son marcas de sus titulares, no están cubiertas por la licencia MIT y solo identifican al operador. VERIFY_BEFORE_DEPLOY: confirmar las condiciones de uso de cada marca.
+
+- Tigo: SVG servido por la portada oficial de movistar.com.co. Claro: PNG de claro.com.co. ETB: SVG de etb.com. Somos: SVG incluido en somosinternet.com.
+- Movistar: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Movistar_2020_logo.svg).
+
 ## Exportaciones
 
 PDF: jsPDF, Helvetica para español; paginado por líneas y numeración. Se usa exactamente el texto editado. Caracteres de otras escrituras y emojis requieren una fuente Unicode adicional no incluida.

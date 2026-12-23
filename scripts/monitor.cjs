@@ -76,7 +76,7 @@ async function test() {
     await phone.screenshot({ path: 'output/summary.png', fullPage: true })
     await phone.getByText(/Router inaccesible/).click()
     await phone.getByRole('button', { name: 'Preparar PQRS (2)' }).click()
-    await phone.getByText('etb', { exact: true }).click()
+    await phone.locator('.operator', { has: phone.getByRole('radio', { name: 'ETB' }) }).click()
     await phone.getByRole('button', { name: 'Continuar' }).click()
     assert(await phone.getByText('Caída 1 · Medida por el monitor').isVisible())
     assert(await phone.getByText('Caída 2 · Registro manual').isVisible())

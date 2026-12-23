@@ -70,7 +70,7 @@ docker buildx build --load --build-context gomodules=.cache/gopath/pkg/mod/cache
 ```text
 src/
   App.tsx, components/   Flujo, consentimiento y panel
-  data/                  Operadores, pretensiones y fuentes
+  data/                  Operadores, documentos, pretensiones y fuentes
   engine/                Carta, chat, PDF, calendario y pruebas
   summary.ts, time.ts    Recorte mensual y validación de fechas
 public/                  Marca e ilustración locales

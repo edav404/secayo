@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { CalendarPlus, Copy, Download, ExternalLink, ShieldCheck } from 'lucide-react'
+import { BookOpen, CalendarPlus, Copy, Download, ExternalLink, ShieldCheck } from 'lucide-react'
 import { downloadIcs, downloadPdf, followUpDate, operators } from '../engine'
 import { colombiaTime } from '../time'
 
@@ -31,10 +31,12 @@ export function Result({
   draft,
   edit,
   operator,
+  openDocuments,
 }: {
   draft: Draft
   edit: (draft: Draft) => void
   operator: string
+  openDocuments: () => void
 }) {
   const [tab, setTab] = useState<keyof Draft>('full')
   const [accepted, setAccepted] = useState(false)
@@ -144,6 +146,10 @@ export function Result({
           Ver canal oficial <ExternalLink size={16} />
         </a>
       )}
+      <button className="link" type="button" onClick={openDocuments}>
+        <BookOpen />
+        Leer contrato y procedimiento de PQR
+      </button>
       <h3 className="mt-6">¿Ya radicaste la PQRS?</h3>
       <p className="hint">
         Programa un recordatorio inicial a 15 días hábiles de la radicación. La fecha es orientativa. Si el

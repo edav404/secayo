@@ -112,6 +112,21 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 23px 0 }
 .stats div + div { border-top: 1px solid var(--line) }
 .stats dd { font-weight: 750; color: #173fae; text-align: right; font-variant-numeric: tabular-nums; min-width: 70px }
 .monitor ul { list-style: disc inside; font-size: 14px }
+.documents h1 { margin: 12px 0; font-size: 33px }
+.documents h2 { margin-top: 30px }
+.documents p { color: var(--muted); margin: 6px 0 16px }
+.documents details { border: 1px solid var(--line); border-radius: 12px; margin-top: 12px; padding: 0 18px }
+.documents summary { display: flex; align-items: center; justify-content: space-between; min-height: 72px; font-size: 14px }
+.documents summary::-webkit-details-marker { display: none }
+.documents summary span::after { content: '+'; display: inline-block; width: 22px; text-align: right; font-size: 20px }
+.documents details[open] summary { margin-bottom: 4px }
+.documents details[open] summary span::after { content: '−' }
+.documents summary .logo { max-width: 45% }
+.documents li + li { border-top: 1px solid var(--line) }
+.documents li { padding: 6px 0 }
+.documents li p { margin: 0 0 8px; font-size: 15px }
+.documents a.link { justify-content: start; text-align: left }
+.documents .note { padding: 11px 14px; background: #f1f5ff; border-radius: 9px; font-size: 15px }
 code { font-size: .92em }
 dialog { width: min(520px,92%); color: inherit; padding: 32px; border: 0; border-radius: 20px; margin: auto }
 dialog::backdrop { background: #11285475 }

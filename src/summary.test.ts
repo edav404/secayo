@@ -1,3 +1,4 @@
+import { operators } from './data/operators'
 import { expect, it } from 'vitest'
 import { monthRows, recentMonths } from './summary'
 import { validateOutages } from './time'
@@ -17,4 +18,14 @@ it('rechaza solapamientos, fechas futuras y periodos vacíos', () => {
   expect(validateOutages([first, first], now)).toContain('superpuestos')
   expect(validateOutages([first], now - 7200000)).toContain('futuro')
   expect(validateOutages([{ ...first, start: '' }], now)).toContain('Completa')
+})
+
+it('enlaza documentos oficiales por HTTPS para cada operador identificado', () => {
+  for (const { name, documents = [] } of operators.filter((o) => o.name !== 'Otro')) {
+    expect(documents.length, name).toBeGreaterThan(0)
+    for (const { url } of documents)
+      expect(new URL(url).hostname + new URL(url).protocol).toMatch(
+        /(^|\.)(tigo\.com\.co|claro\.com\.co|movistar\.com\.co|movistar\.co|etb\.com|somosinternet\.com)https:$/,
+      )
+  }
 })

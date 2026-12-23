@@ -3,6 +3,7 @@ import {
   Activity,
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   CircleHelp,
   FileText,
   LockKeyhole,
@@ -22,6 +23,7 @@ import { validateOutages } from './time'
 import { Operator } from './components/Operator'
 import { Outages, emptyRow } from './components/Outages'
 import { Result, type Draft } from './components/Result'
+import { Documents } from './components/Documents'
 import { Monitor, localMode } from './components/Monitor'
 
 const initial = (): Claim => ({
@@ -71,15 +73,18 @@ export default function App() {
   const [error, setError] = useState('')
   const [draft, setDraft] = useState<Draft | null>(null)
   const [edited, setEdited] = useState(false)
-  const [monitor, setMonitor] = useState(localMode !== 'public')
+  const [view, setView] = useState<'claim' | 'monitor' | 'documents'>(
+    localMode === 'public' ? 'claim' : 'monitor',
+  )
+  const monitor = view === 'monitor'
   const help = useRef<HTMLDialogElement>(null)
   const title = useRef<HTMLHeadingElement>(null)
   const operator = claim.operator === 'Otro' ? other.trim() : claim.operator
 
   useEffect(() => {
     window.scrollTo(0, 0)
-    if (step || monitor) title.current?.focus({ preventScroll: true })
-  }, [step, monitor])
+    if (step || view !== 'claim') title.current?.focus({ preventScroll: true })
+  }, [step, view])
 
   function update(values: Partial<Claim>) {
     setClaim((current) => ({
@@ -110,7 +115,7 @@ export default function App() {
     )
       return
     update({ outages: rows })
-    setMonitor(false)
+    setView('claim')
     setEdited(false)
     setStep(0)
   }
@@ -138,7 +143,7 @@ export default function App() {
             className="wordmark"
             type="button"
             onClick={() => {
-              setMonitor(false)
+              setView('claim')
               enter(0)
             }}
             aria-label="SeCayó, inicio"
@@ -147,7 +152,7 @@ export default function App() {
             Se<span>Cayó</span>
           </button>
           <nav className="flex items-center">
-            <button onClick={() => setMonitor(!monitor)}>
+            <button onClick={() => setView(monitor ? 'claim' : 'monitor')}>
               {monitor ? <FileText /> : <Activity />}
               {monitor ? (
                 'Mi PQRS'
@@ -156,6 +161,14 @@ export default function App() {
                   Monitor<span className="hidden sm:inline">&nbsp;de red</span>
                 </>
               )}
+            </button>
+            <button
+              onClick={() => setView('documents')}
+              aria-label="Documentos"
+              aria-current={view === 'documents' ? 'page' : undefined}
+            >
+              <BookOpen />
+              <span className="hidden sm:inline">Documentos</span>
             </button>
             <button onClick={() => help.current?.showModal()} aria-label="Ayuda">
               <CircleHelp />
@@ -166,7 +179,9 @@ export default function App() {
       </header>
       <main className="mx-auto">
         {monitor ? (
-          <Monitor back={() => setMonitor(false)} begin={startFrom} />
+          <Monitor back={() => setView('claim')} begin={startFrom} />
+        ) : view === 'documents' ? (
+          <Documents back={() => setView('claim')} operator={operator} />
         ) : (
           <>
             {step === 0 && (
@@ -218,6 +233,10 @@ export default function App() {
                         update({})
                       }}
                     />
+                    <button className="link mt-3" type="button" onClick={() => setView('documents')}>
+                      <BookOpen />
+                      Leer los documentos de mi operador
+                    </button>
                   </>
                 )}
                 {step === 1 && <Outages claim={claim} update={update} />}
@@ -290,6 +309,7 @@ export default function App() {
                       setEdited(true)
                     }}
                     operator={operator}
+                    openDocuments={() => setView('documents')}
                   />
                 )}
                 {error && <p role="alert">{error}</p>}

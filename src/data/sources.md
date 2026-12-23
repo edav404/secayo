@@ -22,6 +22,14 @@ Los enlaces también están en operators.ts. No se verificó radicación real ni
 
 - Movistar y Tigo: [comunicado oficial](https://www.movistar.com.co/movistar-ahora-es-tigo), consultado el 23 de diciembre de 2026. Coltel usa la marca Tigo desde octubre de 2026 y Colombia Telecomunicaciones S.A. ESP BIC sigue siendo la empresa prestadora. VERIFY_BEFORE_DEPLOY: confirmar destinatario y canal de PQR para clientes de Movistar.
 
+## Documentos por operador
+
+La sección Documentos usa los enlaces de `operators.ts`, consultados el 23 de diciembre de 2026. Se abrieron los de Claro, Movistar, ETB, Somos, CRC y SIC y la ayuda de compensación de Tigo.
+
+- VERIFY_BEFORE_DEPLOY: abrir a mano `tigo.com.co/pqr` y `tigo.com.co/legal-y-regulatorio/promociones-e-indicadores`. Aparecen en el buscador, pero el sitio rechazó la consulta automática. No se encontró un contrato de servicios fijos de Tigo.
+- VERIFY_BEFORE_DEPLOY: el contrato de Claro indica JUNIO 2025 VS12 aunque el archivo se llama VS11. Existe además un modelo convergente. Confirmar cuál está vigente.
+- Somos: no se encontró un modelo de contrato publicado.
+
 ## Logos
 
 Archivos en `public/operators/`, sin modificar, descargados el 23 de diciembre de 2026. Son marcas de sus titulares, no están cubiertas por la licencia MIT y solo identifican al operador. VERIFY_BEFORE_DEPLOY: confirmar las condiciones de uso de cada marca.

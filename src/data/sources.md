@@ -5,7 +5,8 @@ Consulta: 22 de diciembre de 2026. Datos orientativos para PQR inicial por inter
 ## Normativa
 
 - [CRC 5050 de 2016, compilación oficial](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_5050_2016.htm): arts. 2.1.11.1 y Anexo 2.1 para compensación condicionada; 2.1.24.2 para presentación, constancia y CUN con excepciones; 2.1.24.3 para respuesta a 15 días hábiles, pruebas motivadas y 15 adicionales, silencio positivo y efectos dentro de 72 horas; 2.1.24.5 para recursos en asuntos habilitados. No se incorporan fórmulas, umbrales ni promesas de descuentos. Ante fuerza mayor/caso fortuito revisar además 2.1.12.3.
-- [CRC 7811 de 2025](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_7811_2025.htm): cambios en presentación y respuesta. [CRC 8171 de 2026](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_8171_2026.htm): modificación de recursos. VERIFY_BEFORE_DEPLOY: la compilación marca suspensiones temporales en presentación/recursos; confirmar ámbito y vigencia antes de publicar. Se conservan únicamente reglas comunes sobre plazo, tipo de decisión y presentación simultánea de reposición y subsidiaria apelación ante el operador.
+- [CRC 7811 de 2025](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_7811_2025.htm): cambios en presentación y respuesta. [CRC 8171 de 2026](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_8171_2026.htm): modificación de recursos. El 23 de diciembre de 2026 se contrastó la carta con los arts. 2.1.24.2, 2.1.24.3 y 2.1.24.5 compilados: coinciden los 15 días hábiles, los 15 adicionales por pruebas, el silencio positivo con 72 horas y los recursos en 10 días hábiles. Se conservan únicamente reglas comunes sobre plazo, tipo de decisión y presentación simultánea de reposición y subsidiaria apelación ante el operador.
+- [CRC 8332 de 2026](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_8332_2026.htm), arts. 2 y 11, consultada el 23 de diciembre de 2026: origen de las suspensiones temporales que marca la compilación. Hasta el 31 de diciembre de 2026 suspende solo lo que permite al operador restringir o direccionar el canal de la PQR. No cambia plazos, silencio positivo ni recursos. VERIFY_BEFORE_DEPLOY: revisar en enero de 2027 si hubo prórroga.
 - [Ley 51 de 1983, Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=4954): festivos fijos, trasladables y relativos a Pascua. Los sábados y domingos se excluyen del recordatorio, contado desde el día siguiente; es estimación inicial y no certificación del vencimiento.
 - [Ley 2578 de 2026, Rama Judicial](https://sidn.ramajudicial.gov.co/SIDN/DOCTRINA/TEXTOS_COMPLETOS/infografias/Leyes/2026/Ley_2578_2026.html): festivo de 9 de julio desde 2026. [Criterio oficial de traslado, Circular PCSJC26-26](https://actosadministrativos.ramajudicial.gov.co/Home/DetalleActoAdministrativo/19789). VERIFY_BEFORE_DEPLOY: comprobar futuras modificaciones, festivos extraordinarios y aplicabilidad del calendario al trámite. El motor traslada este festivo al lunes desde 2026.
 
@@ -20,13 +21,13 @@ Los enlaces también están en operators.ts. No se verificó radicación real ni
 - [Somos, procedimiento oficial](https://www.somosinternet.com/legal/procedimiento-tramite-pqr): Servicios y Contacto > PQRs; respuesta por correo.
 - Otro: VERIFY_BEFORE_DEPLOY. Canal desconocido; sin enlace inferido.
 
-- Movistar y Tigo: [comunicado oficial](https://www.movistar.com.co/movistar-ahora-es-tigo), consultado el 23 de diciembre de 2026. Coltel usa la marca Tigo desde octubre de 2026 y Colombia Telecomunicaciones S.A. ESP BIC sigue siendo la empresa prestadora. VERIFY_BEFORE_DEPLOY: confirmar destinatario y canal de PQR para clientes de Movistar.
+- Movistar y Tigo: [comunicado oficial](https://www.movistar.com.co/movistar-ahora-es-tigo), consultado el 23 de diciembre de 2026. Coltel usa la marca Tigo desde octubre de 2026 y Colombia Telecomunicaciones S.A. ESP BIC sigue siendo la empresa prestadora. VERIFY_BEFORE_DEPLOY: confirmar canal de PQR para clientes de Movistar. La carta y el chat se dirigen a «Colombia Telecomunicaciones S.A. ESP BIC (Tigo, antes Movistar)».
 
 ## Documentos por operador
 
 La sección Documentos usa los enlaces de `operators.ts`, consultados el 23 de diciembre de 2026. Se abrieron los de Claro, Movistar, ETB, Somos, CRC y SIC y la ayuda de compensación de Tigo.
 
-- VERIFY_BEFORE_DEPLOY: abrir a mano `tigo.com.co/pqr` y `tigo.com.co/legal-y-regulatorio/promociones-e-indicadores`. Aparecen en el buscador, pero el sitio rechazó la consulta automática. No se encontró un contrato de servicios fijos de Tigo.
+- Tigo: `tigo.com.co/pqr` y `tigo.com.co/legal-y-regulatorio/promociones-e-indicadores` se abrieron a mano el 23 de diciembre de 2026 y muestran la radicación de PQR y el marco legal y regulatorio. No se encontró un contrato de servicios fijos de Tigo.
 - VERIFY_BEFORE_DEPLOY: el contrato de Claro indica JUNIO 2025 VS12 aunque el archivo se llama VS11. Existe además un modelo convergente. Confirmar cuál está vigente.
 - Somos: no se encontró un modelo de contrato publicado.
 

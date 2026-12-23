@@ -1,5 +1,5 @@
 import { validateOutages } from '../time'
-import { requests } from '../data/operators'
+import { operators, requests } from '../data/operators'
 
 export type Outage = { start: string; end: string | null; source: 'manual' | 'observed' }
 export const documentTypes = ['CC', 'CE', 'PPT', 'NIT'] as const
@@ -71,6 +71,7 @@ function outageText(outage: Outage, now: Date): string {
 }
 
 export function generateClaim(claim: Claim, now: Date): { full: string; short: string } {
+  const addressee = operators.find((o) => o.name === claim.operator)?.addressee ?? field(claim.operator)
   const id = claim.documentType + ' ' + field(claim.document)
   if (!Number.isFinite(now.getTime())) throw new Error('La fecha de elaboración no es válida.')
   const issue = validateOutages(claim.outages, now.getTime())
@@ -102,7 +103,7 @@ export function generateClaim(claim: Claim, now: Date): { full: string; short: s
     ' s'
   const full = `${field(claim.city)}, ${display(now)} (hora de Colombia)
 
-Señores ${field(claim.operator)}
+Señores ${addressee}
 Área de Peticiones, Quejas y Reclamos
 Asunto: PQR por interrupciones del servicio de internet hogar
 
@@ -149,7 +150,7 @@ Contrato o cuenta: ${field(claim.contract)}`
         display(new Date(o.start)) + ' a ' + (o.end ? display(new Date(o.end)) : 'la fecha de este mensaje'),
     )
   const short = [
-    'Hola, quiero radicar una PQR ante ' + field(claim.operator) + ' por fallas de internet hogar.',
+    'Hola, quiero radicar una PQR ante ' + addressee + ' por fallas de internet hogar.',
     field(claim.name) + ', documento ' + id + ', contrato ' + field(claim.contract) + '.',
     field(claim.address) + ', ' + field(claim.city) + '.',
     periods.join('; ') +

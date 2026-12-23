@@ -25,11 +25,11 @@ Nada de esta página se debe publicar sin contrastarlo con la compilación.
 
 ## VERIFY_BEFORE_DEPLOY
 
-- [ ] Texto vigente del artículo 2.1.11.1 y su alcance.
-- [ ] Anexo 2.1: si hay un mínimo de horas y cómo se calcula la compensación. **No está confirmado: no publicar cifras.**
-- [ ] Numeración de PQR y recursos. Hay fuentes que citan la serie 2.1.24 y otras la 2.1.25.
-- [ ] Plazos de 15 días hábiles, 10 días hábiles y 72 horas.
-- [ ] Modificaciones de 2026 que afecten a usuarios. La Resolución 8171 de 2026 cambió artículos de la 5050.
+- [x] Texto vigente del artículo 2.1.11.1 y su alcance. Modificado por la Resolución 5929 de 2020.
+- [x] Anexo 2.1, numeral 1.1: más de 2,5 horas continuas o interrumpidas en un mismo mes por causas imputables al operador; 7 horas en los municipios del Anexo 2.10. En pospago, valor mensual / 720 × horas sin servicio. La app no publica estas cifras.
+- [x] Numeración de PQR y recursos: serie 2.1.24. La 2.1.25 trata los medios de atención.
+- [x] Plazos de 15 días hábiles y 72 horas (2.1.24.3) y 10 días hábiles (2.1.24.5).
+- [x] Modificaciones de 2026: la 8171 cambió recursos y envío de decisiones; la 8332 fijó medidas temporales por el sismo hasta el 31 de diciembre de 2026.
 - [ ] Razón social y canales de PQRS de Tigo, Claro, Movistar, ETB y Somos, en sus sitios oficiales.
 
 Mientras un punto siga pendiente, la PQRS cita la Resolución CRC 5050 de 2016 «y sus modificaciones», sin número de

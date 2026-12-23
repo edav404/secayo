@@ -2,6 +2,7 @@ export type OfficialDocument = { title: string; about: string; url: string }
 
 export const operators: {
   name: string
+  addressee?: string
   logo?: string
   guide: string
   url?: string
@@ -59,6 +60,7 @@ export const operators: {
   },
   {
     name: 'Movistar',
+    addressee: 'Colombia Telecomunicaciones S.A. ESP BIC (Tigo, antes Movistar)',
     logo: 'movistar.svg',
     note: 'Desde octubre de 2026 la marca es Tigo. La empresa prestadora sigue siendo Colombia Telecomunicaciones S.A. ESP BIC.',
     documents: [

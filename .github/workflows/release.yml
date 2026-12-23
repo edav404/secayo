@@ -44,8 +44,8 @@ jobs:
         shell: pwsh
         run: |
           Get-FileHash artifacts/pqrs-monitor-windows-amd64.zip, artifacts/pqrs-monitor-setup.exe -Algorithm SHA256 |
-            ForEach-Object { "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)" } |
-            Set-Content artifacts/SHA256SUMS.txt
+            ForEach-Object { "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)`n" } |
+            Set-Content artifacts/SHA256SUMS.txt -NoNewline
       - uses: actions/upload-artifact@v4
         with:
           name: pqrs-monitor-windows

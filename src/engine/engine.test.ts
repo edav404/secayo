@@ -42,6 +42,14 @@ describe('generación de PQR', () => {
     expect(result.full).toContain('10 días hábiles')
     expect(result.full).toContain('no interpone anticipadamente recursos')
   })
+  it('dirige la PQR de Movistar a la empresa prestadora y conserva los demás nombres', () => {
+    const company = 'Colombia Telecomunicaciones S.A. ESP BIC (Tigo, antes Movistar)'
+    const movistar = generateClaim({ ...claim, operator: 'Movistar' }, now)
+    expect(movistar.full).toContain('Señores ' + company)
+    expect(movistar.short).toContain('PQR ante ' + company)
+    expect(generateClaim({ ...claim, operator: 'Claro' }, now).full).toContain('Señores Claro\n')
+    expect(generateClaim(claim, now).full).toContain('Señores Operador local\n')
+  })
   it('rechaza fechas futuras y períodos invertidos', () => {
     expect(() =>
       generateClaim(

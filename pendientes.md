@@ -4,15 +4,18 @@ Lista al 23 de diciembre de 2026. La web se publicó con estos puntos abiertos. 
 
 ## Legal y contenido
 
-- [ ] Revisar la vigencia, modificaciones y suspensiones de la Resolución CRC 5050 de 2016, las excepciones al CUN y la procedencia de los recursos. El detalle está en [`docs/LEGAL.md`](docs/LEGAL.md).
+- [x] Contrastar los plazos, el silencio positivo, los recursos y las suspensiones con la compilación oficial de la CRC (23 de diciembre de 2026). El detalle está en [`docs/LEGAL.md`](docs/LEGAL.md).
+- [ ] Pedir a una persona abogada que revise la carta.
+- [ ] Revisar las excepciones al CUN en la Circular Única de la SIC.
+- [ ] En enero de 2027, comprobar si se prorrogó la [Resolución CRC 8332 de 2026](https://normograma.crcom.gov.co/crc/compilacion/docs/resolucion_crc_8332_2026.htm), vigente hasta el 31 de diciembre de 2026.
 - [ ] Confirmar el calendario aplicable, los festivos y posibles ampliaciones. El recordatorio inicial no declara silencio administrativo positivo.
 - [ ] Confirmar las condiciones de uso de los logos de Tigo, Claro, Movistar, ETB y Somos.
 
 ## Operadores
 
-- [ ] Decidir el destinatario de la carta para clientes de Movistar. Hoy dice «Señores Movistar». Propuesta: «Colombia Telecomunicaciones S.A. ESP BIC (Tigo, antes Movistar)».
+- [x] Dirigir la carta de Movistar a «Colombia Telecomunicaciones S.A. ESP BIC (Tigo, antes Movistar)».
 - [ ] Confirmar el canal de PQR para clientes de Movistar tras el cambio a la marca Tigo.
-- [ ] Abrir a mano los enlaces de Tigo que rechazaron la consulta automática: [PQR](https://www.tigo.com.co/pqr) y [marco legal](https://www.tigo.com.co/legal-y-regulatorio/promociones-e-indicadores).
+- [x] Abrir a mano los enlaces de Tigo que rechazaron la consulta automática (23 de diciembre de 2026): [PQR](https://www.tigo.com.co/pqr) y [marco legal](https://www.tigo.com.co/legal-y-regulatorio/promociones-e-indicadores).
 - [ ] Confirmar qué contrato fijo de Claro está vigente. El documento dice VS12 y el archivo se llama VS11; también existe un modelo convergente.
 - [ ] Buscar o solicitar los contratos de servicios fijos de Tigo y Somos. No se encontraron publicados.
 - [ ] Comprobar los canales de los cinco operadores con una radicación real. No inferir enlaces para «Otro».
@@ -25,8 +28,12 @@ Lista al 23 de diciembre de 2026. La web se publicó con estos puntos abiertos. 
 
 ## Experiencia
 
-- [ ] Probar la web en un celular real y en un navegador integrado de redes sociales.
+- [ ] Probar la [web](https://edav404.github.io/secayo/) en un celular real con datos inventados: recorrido completo, PDF y recordatorio. Repetir dentro de Instagram o Facebook.
 - [ ] Medir con personas usuarias cuánto tardan, sin telemetría.
+
+## GitHub
+
+- [ ] Agregar y verificar el correo público de los commits en Settings → Emails para que aparezcan en el perfil.
 
 ## Más adelante
 

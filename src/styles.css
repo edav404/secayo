@@ -112,6 +112,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 23px 0 }
 .stats div + div { border-top: 1px solid var(--line) }
 .stats dd { font-weight: 750; color: #173fae; text-align: right; font-variant-numeric: tabular-nums; min-width: 70px }
 .monitor ul { list-style: disc inside; font-size: 14px }
+.compensation ul { list-style: disc; margin: 0 0 12px; padding-left: 20px }
+.compensation li + li { margin-top: 8px }
+.compensation a.link { justify-content: start; text-align: left }
+.documents .compensation li { border: 0; padding: 0 }
 .documents h1 { margin: 12px 0; font-size: 33px }
 .documents h2 { margin-top: 30px }
 .documents p { color: var(--muted); margin: 6px 0 16px }

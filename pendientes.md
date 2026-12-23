@@ -24,7 +24,7 @@ Lista al 23 de diciembre de 2026. La web se publicó con estos puntos abiertos. 
 
 - [ ] Validar en Ubuntu con Ethernet y un celular real la recuperación de la conexión, el cambio de red, la suspensión y el QR.
 - [ ] Probar el instalador en un Windows limpio y comparar los hashes. No tiene firma digital, así que Windows puede mostrar una advertencia.
-- [ ] Publicar la imagen o el paquete de Linux con el nombre SeCayó. La publicación automática solo genera los archivos de Windows.
+- [x] Publicar el paquete de Linux con el nombre SeCayó (v0.1.1).
 
 ## Experiencia
 

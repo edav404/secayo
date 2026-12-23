@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Clock3, Plus, Trash2 } from 'lucide-react'
+import { Compensation } from './Compensation'
 import type { Claim, Outage } from '../engine'
 import { colombiaTime, duration, iso } from '../time'
 
@@ -92,6 +93,10 @@ export function Outages({ claim, update }: { claim: Claim; update: (values: Part
         <Plus size={18} />
         Agregar otra caída
       </button>
+      <details className="optional">
+        <summary>¿Cuándo aplica la compensación?</summary>
+        <Compensation />
+      </details>
       <details className="optional">
         <summary>Afectación, ticket previo y descripción (opcional)</summary>
         <div className="fields">

@@ -32,18 +32,25 @@ Si el paquete está en otra carpeta, pasa `/DPackageDirectory=C:\ruta\absoluta\a
 
 ## Ubuntu con Docker
 
-Requisitos: Docker Engine y Docker Compose en un equipo Ubuntu conectado a la red que se desea observar. Desde la raíz:
+Requisitos: Docker Engine y Docker Compose en un equipo Ubuntu x86-64 conectado a la red que se desea observar. Descarga el paquete del release y comprueba el hash:
+
+```sh
+curl -LO https://github.com/edav404/secayo/releases/latest/download/secayo-monitor-linux-amd64.tar.gz
+curl -LO https://github.com/edav404/secayo/releases/latest/download/SHA256SUMS.txt
+sha256sum -c --ignore-missing SHA256SUMS.txt
+tar xzf secayo-monitor-linux-amd64.tar.gz
+cd secayo-monitor
+docker load -i secayo-monitor-linux-amd64.tar
+docker compose up -d --no-build
+```
+
+Para actualizar, detén el servicio, extrae la nueva versión en la misma carpeta y repite los dos últimos comandos. El nombre de la carpeta identifica el volumen con el historial.
+
+Si prefieres compilarlo, desde la raíz del repositorio:
 
 ```sh
 docker compose up --build -d
 docker compose logs --tail 100 monitor
-```
-
-Si recibiste la imagen para Linux x86-64 ya compilada, coloca `compose.yaml` y `pqrs-monitor-linux-amd64.tar` en una carpeta del servidor. Comprueba su procedencia y el hash antes de cargarla.
-
-```sh
-docker load -i pqrs-monitor-linux-amd64.tar
-docker compose up -d --no-build
 ```
 
 El servicio usa la red del host para observar su puerta de enlace y dirección MAC. La imagen incluye `iproute2` e `iputils-ping`. No necesita contenedor privilegiado. El volumen `pqrs-data` monta `/data`; `PQRS_DATA_DIR=/data` mantiene SQLite fuera de la imagen. El proceso usa UID/GID 10001. Si sustituyes el volumen por una carpeta del host, esa carpeta debe permitir escritura a ese UID.
@@ -68,6 +75,6 @@ No retires el volumen de datos. Antes de hacer una copia de SQLite, detén el se
 
 `deploy.yml` verifica la web y Go (Windows y Linux). En `main` publica exclusivamente `dist/` en GitHub Pages. Configura Pages para usar GitHub Actions en los ajustes del repositorio. Pages conserva el modo web manual; no ejecuta el monitor ni almacena SQLite.
 
-`release.yml` construye el ZIP y el instalador en un runner Windows al recibir un tag estable `vMAJOR.MINOR.PATCH`. El runner descarga Inno Setup 6.7.4 desde el proyecto oficial, verifica el hash SHA256 y la firma del editor y usa el compilador en modo portátil. Publica los tres archivos de descarga en el release del tag. La ejecución manual solo genera artefactos, sin crear un release. El token efímero de GitHub Actions es suficiente; no se requieren claves privadas ni tokens personalizados.
+`release.yml` construye el ZIP y el instalador en un runner Windows al recibir un tag estable `vMAJOR.MINOR.PATCH`. El runner descarga Inno Setup 6.7.4 desde el proyecto oficial, verifica el hash SHA256 y la firma del editor y usa el compilador en modo portátil. En un runner Linux construye la imagen Docker, arma `secayo-monitor-linux-amd64.tar.gz` y comprueba que arranca. Publica las tres descargas y `SHA256SUMS.txt` en el release del tag. La ejecución manual solo genera artefactos, sin crear un release. El token efímero de GitHub Actions es suficiente; no se requieren claves privadas ni tokens personalizados.
 
-Crear o enviar tags, habilitar Pages y ejecutar despliegues son acciones separadas: estos archivos solamente definen su automatización. El repositorio no firma, publica imágenes Docker ni consume servicios pagos.
+Crear o enviar tags, habilitar Pages y ejecutar despliegues son acciones separadas: estos archivos solamente definen su automatización. El repositorio no firma, no sube imágenes a un registro Docker ni consume servicios pagos.

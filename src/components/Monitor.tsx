@@ -62,7 +62,7 @@ function Install() {
       </p>
       {repo ? (
         <a className="link" href={repo + '/releases/latest'} target="_blank" rel="noreferrer">
-          Ver descargas de Windows <ArrowRight />
+          Ver descargas <ArrowRight />
         </a>
       ) : (
         <p>
@@ -75,8 +75,9 @@ function Install() {
         Ubuntu con Docker
       </h3>
       <p>
-        Desde la carpeta del proyecto en tu servidor, ejecuta <code>docker compose up --build -d</code>. Para
-        abrir el panel desde otro equipo, sigue la guía del túnel SSH.
+        Descarga <code>secayo-monitor-linux-amd64.tar.gz</code> en un servidor x86-64 de tu casa,
+        extráelo y sigue el archivo LEEME. No tienes que compilar nada. Para abrir el panel desde otro equipo,
+        usa el túnel SSH de la guía.
       </p>
       {repo && (
         <a className="link" href={repo + '/tree/HEAD/packaging'} target="_blank" rel="noreferrer">

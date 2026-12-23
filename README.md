@@ -33,7 +33,7 @@ La prueba móvil abre Chrome instalado en modo headless y espera la web en `http
 
 ## Monitor opcional
 
-Usa el ZIP de Windows x64 o un servidor Ubuntu en la red de casa. Consulta la [guía de instalación y compilación](packaging/README.md). Para Docker en Ubuntu:
+Usa el ZIP de Windows x64 o un servidor Ubuntu en la red de casa. Consulta la [guía de instalación y compilación](packaging/README.md). Para Ubuntu hay un paquete con la imagen Docker ya compilada en [Releases](https://github.com/edav404/secayo/releases/latest). Para compilarla tú:
 
 ```sh
 docker compose up --build -d
@@ -94,7 +94,7 @@ gh workflow run deploy.yml --ref main
 gh workflow run release.yml --ref main
 ```
 
-La segunda ejecución genera artefactos de Windows. Para crear una publicación descargable usa un tag de versión estable, por ejemplo `v0.1.0`, en GitHub. El enlace público a las descargas depende de que exista una publicación. No subas el proyecto completo a Pages.
+La segunda ejecución genera los artefactos de Windows y Linux. Para crear una publicación descargable usa un tag de versión estable, por ejemplo `v0.1.0`, en GitHub. El enlace público a las descargas depende de que exista una publicación. No subas el proyecto completo a Pages.
 
 ## VERIFY_BEFORE_DEPLOY
 

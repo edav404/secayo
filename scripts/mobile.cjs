@@ -49,6 +49,8 @@ async function run() {
     await page.getByLabel('Inicio 1').fill('2026-01-16T13:00')
     await page.getByLabel('Sigue caído').uncheck()
     await page.getByLabel('Fin 1').fill('2026-01-16T16:00')
+    await page.locator('summary', { hasText: '¿Cuándo aplica la compensación?' }).click()
+    assert(await page.getByText('más de 2 horas y media en un mismo mes').isVisible())
     await shot('dates')
     await click('Continuar')
     assert.equal(await page.getByRole('checkbox', { name: 'Restablecimiento del servicio' }).isChecked(), false)

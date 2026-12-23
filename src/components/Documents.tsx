@@ -1,4 +1,5 @@
 import { ArrowLeft, ExternalLink } from 'lucide-react'
+import { Compensation } from './Compensation'
 import { commonDocuments, documentsReviewed, operators, type OfficialDocument } from '../data/operators'
 
 function List({ items }: { items: OfficialDocument[] }) {
@@ -43,6 +44,8 @@ export function Documents({ back, operator }: { back: () => void; operator: stri
             </details>
           ),
       )}
+      <h2>¿Cuándo aplica la compensación?</h2>
+      <Compensation />
       <h2>Para cualquier operador</h2>
       <List items={commonDocuments} />
       <p>

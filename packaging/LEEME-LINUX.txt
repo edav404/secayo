@@ -1,0 +1,16 @@
+SeCayó: monitor para Linux x86-64 con Docker
+
+Necesitas Docker Engine y Docker Compose en un equipo conectado a la red de tu casa.
+Desde esta carpeta ejecuta:
+
+  docker load -i secayo-monitor-linux-amd64.tar
+  docker compose up -d --no-build
+
+Abre http://localhost:8787 en el mismo equipo y pulsa "Activar medición".
+Si es un servidor sin pantalla, ejecuta esto en tu computador y abre la misma dirección:
+
+  ssh -N -L 8787:127.0.0.1:8787 usuario@equipo-ubuntu
+
+Para detenerlo sin perder el historial: docker compose stop
+Para actualizar, usa siempre una carpeta con el mismo nombre: así se conserva el historial.
+Guía completa: https://github.com/edav404/secayo/tree/main/packaging

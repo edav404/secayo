@@ -98,11 +98,6 @@ La segunda ejecución genera artefactos de Windows. Para crear una publicación 
 
 ## VERIFY_BEFORE_DEPLOY
 
-- [ ] Revisar la vigencia, modificaciones y suspensiones de la CRC 5050, las excepciones al CUN y la procedencia de los recursos con las [fuentes oficiales](src/data/sources.md).
-- [ ] Confirmar el calendario aplicable, los festivos y posibles ampliaciones. El recordatorio inicial no declara silencio administrativo positivo.
-- [ ] Comprobar los canales de los cinco operadores, especialmente Tigo y Movistar. No inferir enlaces para Otro.
-- [ ] Validar en Ubuntu con Ethernet y un celular real la recuperación de la conexión, el cambio de red, la suspensión y el QR. Probar un navegador integrado de redes sociales.
-- [ ] Probar el instalador en Windows limpio, comparar los hashes y revisar el acceso público de Pages y Releases.
-- [ ] Medir el tiempo real con personas usuarias sin telemetría. Confirmar el uso de marcas de operadores antes de difusión.
+Los puntos sin verificar y las tareas abiertas están en [pendientes.md](pendientes.md).
 
 Las referencias a los operadores son identificativas. El proyecto es independiente. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) y la [licencia MIT](LICENSE).

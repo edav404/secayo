@@ -45,8 +45,13 @@ export const operators: {
       },
       {
         title: 'Contrato único de servicios fijos',
-        about: 'Modelo de junio de 2025. Incluye la compensación por indisponibilidad.',
+        about: 'Modelo de junio de 2025, si contrataste solo servicios del hogar.',
         url: 'https://www.claro.com.co/portal/co/recursos_contenido/pdf/CONTRATO_UNICO_DE_SERVICIOS_FIJOS-VS11.pdf',
+      },
+      {
+        title: 'Contrato convergente, hogar y móvil',
+        about: 'Modelo de julio de 2026, si tienes hogar y celular pospago en un mismo contrato.',
+        url: 'https://www.claro.com.co/portal/co/recursos_contenido/pdf/contrato-unico-convergente-servicios-fijos-y-moviles-en-la-modalidad-pospago.pdf',
       },
       {
         title: 'Factores que limitan el internet fijo',
@@ -150,7 +155,7 @@ export const operators: {
   },
 ]
 
-export const documentsReviewed = '23 de diciembre de 2026'
+export const documentsReviewed = '25 de diciembre de 2026'
 export const commonDocuments: OfficialDocument[] = [
   {
     title: 'Resolución CRC 5050 de 2016',

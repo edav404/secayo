@@ -28,12 +28,22 @@ Los enlaces también están en operators.ts. No se verificó radicación real ni
 La sección Documentos usa los enlaces de `operators.ts`, consultados el 23 de diciembre de 2026. Se abrieron los de Claro, Movistar, ETB, Somos, CRC y SIC y la ayuda de compensación de Tigo.
 
 - Tigo: `tigo.com.co/pqr` y `tigo.com.co/legal-y-regulatorio/promociones-e-indicadores` se abrieron a mano el 23 de diciembre de 2026 y muestran la radicación de PQR y el marco legal y regulatorio. No se encontró un contrato de servicios fijos de Tigo.
-- VERIFY_BEFORE_DEPLOY: el contrato de Claro indica JUNIO 2025 VS12 aunque el archivo se llama VS11. Existe además un modelo convergente. Confirmar cuál está vigente.
+- Claro: su [lista oficial de contratos](https://www.claro.com.co/portal/co/legal-regulatorio/lightbox/descripcion-ED-55.html), consultada el 25 de diciembre de 2026, publica a la vez el contrato de servicios fijos (JUNIO 2025 VS12, en un archivo llamado VS11) y el [convergente](https://www.claro.com.co/portal/co/recursos_contenido/pdf/contrato-unico-convergente-servicios-fijos-y-moviles-en-la-modalidad-pospago.pdf) (JULIO 2026 - 2). Se enlazan ambos.
 - Somos: no se encontró un modelo de contrato publicado.
 
 ## Logos
 
-Archivos en `public/operators/`, sin modificar, descargados el 23 de diciembre de 2026. Son marcas de sus titulares, no están cubiertas por la licencia MIT y solo identifican al operador. VERIFY_BEFORE_DEPLOY: confirmar las condiciones de uso de cada marca.
+Archivos en `public/operators/`, sin modificar, descargados el 23 de diciembre de 2026. Son marcas de sus titulares, no están cubiertas por la licencia MIT y solo identifican al operador. VERIFY_BEFORE_DEPLOY: pedir autorización o revisión legal, o cambiar los logos por nombres en texto.
+
+Condiciones consultadas el 25 de diciembre de 2026:
+
+- [Movistar](https://descubre.movistar.co/atencion-cliente/politicas-de-privacidad/condiciones-web.html): prohíbe usar los contenidos de su portal, en especial las marcas, sin consentimiento previo y escrito.
+- [Tigo](https://transacciones.tigo.com.co/recargas/terminos-y-condiciones): prohíbe usar sus marcas de forma comercial o engañosa, o como enlace a otros sitios sin aprobación escrita. Son los términos de su portal de recargas.
+- [Claro](https://cdn.claro.com.co/imagenes/v9/assets/pdf/Terminos%20y%20Condiciones%20v9.pdf), num. 16: prohíbe reutilizar los contenidos de su tienda en línea, logos incluidos, sin consentimiento previo y expreso.
+- ETB y Somos: no se encontraron condiciones sobre el uso de sus logos.
+- [Decisión 486 de la Comunidad Andina](https://www.comunidadandina.org/StaticFiles/DocOf/DEC486.pdf), art. 157: permite ciertos usos informativos de una marca ajena, de buena fe y sin confundir al público. No se confirmó que cubra reproducir logos en esta app.
+
+Procedencia:
 
 - Tigo: SVG servido por la portada oficial de movistar.com.co. Claro: PNG de claro.com.co. ETB: SVG de etb.com. Somos: SVG incluido en somosinternet.com.
 - Movistar: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Movistar_2020_logo.svg).

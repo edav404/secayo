@@ -52,6 +52,10 @@ export function Documents({ back, operator }: { back: () => void; operator: stri
         Enlaces revisados el {documentsReviewed}. Los publica cada entidad y pueden cambiar. El contrato que
         vale es el que firmaste: si no lo tienes, pídele una copia a tu operador.
       </p>
+      <p>
+        Los nombres y logos son marcas de sus titulares y solo identifican a cada operador. SeCayó es
+        independiente: no está afiliada a ellos ni cuenta con su respaldo.
+      </p>
     </section>
   )
 }

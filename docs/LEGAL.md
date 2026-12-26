@@ -30,6 +30,7 @@ Nada de esta página se debe publicar sin contrastarlo con la compilación.
 - [x] Numeración de PQR y recursos: serie 2.1.24. La 2.1.25 trata los medios de atención.
 - [x] Plazos de 15 días hábiles y 72 horas (2.1.24.3) y 10 días hábiles (2.1.24.5).
 - [x] Modificaciones de 2026: la 8171 cambió recursos y envío de decisiones; la 8332 fijó medidas temporales por el sismo hasta el 31 de diciembre de 2026.
+- [x] Excepciones al CUN: [Circular Única de la SIC, Título III](https://sedeelectronica.sic.gov.co/sites/default/files/normatividad/092022/T%C3%ADtulo%20III%20Versi%C3%B3n%2029-09-2022.pdf), num. 3.2.1, versión del 29 de septiembre de 2022, la más reciente que se encontró. No se asigna a solicitudes que el operador resuelve de inmediato y a favor, reconocimiento del silencio positivo, respuestas automáticas de llamadas, centrales de riesgo, datos personales y garantías de equipos. Una PQR por caídas debe recibir CUN salvo que se resuelva de inmediato a favor.
 - [ ] Razón social y canales de PQRS de Tigo, Claro, Movistar, ETB y Somos, en sus sitios oficiales.
 
 Mientras un punto siga pendiente, la PQRS cita la Resolución CRC 5050 de 2016 «y sus modificaciones», sin número de
